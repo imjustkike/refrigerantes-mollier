@@ -33,7 +33,6 @@ const MainAppContent: React.FC = () => {
       }
     }
   };
-
   return (
     <div className={`flex flex-col w-screen h-screen overflow-hidden ${themeMode === 'dark' ? 'dark' : ''} bg-[#f4f5f8] dark:bg-[#0f1115] text-slate-800 dark:text-slate-100 antialiased selection:bg-sky-600 selection:text-white font-sans transition-colors duration-200`}>
       {/* Top Header */}
